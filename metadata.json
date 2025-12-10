@@ -1,0 +1,5 @@
+{
+  "name": "Nexus RPG - Gerenciador de Personagens",
+  "description": "Uma ferramenta completa para Mestres e Jogadores gerenciarem fichas, inventários, habilidades e imagens de seus personagens de RPG, com auxílio de IA.",
+  "requestFramePermissions": []
+}

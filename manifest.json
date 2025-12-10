@@ -1,0 +1,21 @@
+{
+  "short_name": "Nexus RPG",
+  "name": "Nexus RPG - Gerenciador de Personagens",
+  "icons": [
+    {
+      "src": "https://placehold.co/192x192/1e293b/d97706?text=RPG",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://placehold.co/512x512/1e293b/d97706?text=RPG",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "orientation": "portrait"
+}
